@@ -4,8 +4,8 @@
 
 ## Co przećwiczysz
 
-- **Blok 1** — usuwanie węzłów z listy jednokierunkowej, sprawdzanie nawiasów za pomocą stosu oraz zliczanie danych w słowniku.
-- **Blok 2** — wyszukiwanie liniowe i binarne, sortowanie przez wstawianie oraz rekurencję i sortowanie przez scalanie.
+- **[Blok 1](Blok_1/Cwiczenia)** — usuwanie węzłów z listy jednokierunkowej, sprawdzanie nawiasów za pomocą stosu oraz zliczanie danych w słowniku.
+- **[Blok 2](Blok_2/Cwiczenia)** — wyszukiwanie liniowe i binarne, sortowanie przez wstawianie oraz rekurencję i sortowanie przez scalanie.
 
 ## Jak zacząć
 
@@ -14,7 +14,7 @@ Wybierz plik z katalogu ćwiczeń, przeczytaj polecenie na jego początku i uzup
 Pierwsze ćwiczenie uruchomisz z głównego katalogu repozytorium poleceniem:
 
 ```powershell
-python "Blok 1/Blok 1 - Ćwiczenia/lekcja_1_listy.py"
+python Blok_1/Cwiczenia/lekcja_1_listy.py
 ```
 
 ## Autor i prawa do materiałów

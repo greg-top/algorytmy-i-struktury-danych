@@ -5,9 +5,9 @@
 ~$*
 .~lock.*#
 
-# Materiały dla prowadzącego
-/Blok 1/Blok 1 - Dla prowadzącego/
-/Blok 2/Dla prowadzącego/
+# Lokalne materiały dla prowadzącego we wszystkich blokach
+Dla_prowadzacego/
+*Dla prowadzącego/
 
 # Pliki generowane przez Pythona
 __pycache__/
