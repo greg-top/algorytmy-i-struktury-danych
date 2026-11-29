@@ -96,6 +96,20 @@ liczby_pierwsze = [
     7883, 7901, 7907, 7919,
 ]
 
+print("Przykład z OrderFlow")
+products = [
+    {"id": "ORD-0027", "product_name": "Laptop", "brand": "NovaTech"},
+    {"id": "ORD-0041", "product_name": "Monitor", "brand": "ClearView"},
+    {"id": "ORD-0053", "product_name": "Klawiatura", "brand": "KeyWave"},
+    {"id": "ORD-0068", "product_name": "Mysz", "brand": "KeyWave"},
+    {"id": "ORD-0074", "product_name": "Słuchawki", "brand": "SoundPeak"},
+    {"id": "ORD-0089", "product_name": "Głośnik", "brand": "SoundPeak"},
+    {"id": "ORD-0102", "product_name": "Kamera", "brand": "ClearView"},
+    {"id": "ORD-0116", "product_name": "Tablet", "brand": "NovaTech"},
+    {"id": "ORD-0135", "product_name": "Drukarka", "brand": "PrintCore"},
+    {"id": "ORD-0148", "product_name": "Router", "brand": "NetBridge"},
+]
+
 
 def run():
     print("Code goes here")
